@@ -1,5 +1,5 @@
 baseURL = "https://blog.francistm.com"
-languageCode = "zh-CN"
+locale = "zh-CN"
 title = "Francis' Blog"
 hasCJKLanguage = true
 enableEmoji = true

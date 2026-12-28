@@ -17,7 +17,7 @@
     <link>{{ .Permalink }}</link>
     <description>Recent content {{ if ne  .Title  .Site.Title }}{{ with .Title }}in {{.}} {{ end }}{{ end }}on {{ .Site.Title }}</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>{{ .Site.LanguageCode }}</language>
+    <language>{{ .Site.Language.Locale }}</language>
     <managingEditor>{{ .Site.Params.Author.email }} ({{ .Site.Params.Author.name }})</managingEditor>
     <webMaster>{{ .Site.Params.Author.email }} ({{ .Site.Params.Author.name }})</webMaster>
     <copyright>{{ .Site.Copyright }}</copyright>
